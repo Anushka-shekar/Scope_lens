@@ -1,0 +1,6 @@
+{
+  "name": "ScopeLens AI",
+  "description": "Evidence-first project scope analyzer that converts client requests into verified requirements, risk registers, clarification questions, and editable briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
